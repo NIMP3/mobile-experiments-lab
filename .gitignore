@@ -1,0 +1,240 @@
+############################
+# OS & general
+############################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.swn
+*.bak
+
+# IDEs / Editors
+############################
+
+# JetBrains / Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+# VSCode
+.vscode/
+.history/
+
+# Xcode / iOS / macOS
+############################
+
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+# iOS specific
+*.ipa
+*.dSYM.zip
+*.dSYM
+# Swift Package Manager
+.build/
+# Carthage
+Carthage/Build/
+# CocoaPods
+Pods/
+# Accio dependency manager
+Dependencies/
+.accio/
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Android / Kotlin / Java
+############################
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+local.properties
+.gradle.local/
+gradle-app.setting
+
+# Android Studio
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_ 
+*.aab
+*.dex
+*.class
+gen/
+bin/
+obj/
+
+# Keystores (nunca subir claves reales)
+*.jks
+*.keystore
+*.jceks
+*.ks
+*.properties.keystore
+
+# NDK
+obj/
+
+# Kotlin / Java
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Kotlin Multiplatform
+############################
+
+# KMP shared build outputs
+/.konan/
+**/.konan/
+**/build/
+# Native
+**/xcframeworks/
+**/kotlin/ios/
+**/kotlin/native/
+
+# React Native / JS / TS
+############################
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Metro / React Native
+.expo/
+.expo-shared/
+.expo-packager-cache/
+.expo-dev-tools/
+bundle/
+dist/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# React Native caches
+*.packager
+# React Native Android / iOS intermediate
+*.hprof
+
+# Babel & other tools
+.cache/
+.tmp/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Flutter
+############################
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Flutter iOS & Android
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+android/.gradle/
+android/app/**/*.keystore
+android/app/**/*.jks
+
+# Flutter web
+web/.dart_tool/
+web/build/
+
+# Generated files
+flutter_export_environment.sh
+**/generated_plugin_registrant.dart
+
+# Misc / Tools
+############################
+
+# Firebase / Google Services (mantenerlos fuera de VCS si son sensibles)
+google-services.json
+GoogleService-Info.plist
+
+# Env files
+.env
+.env.*
+*.env
+
+# Coverage / Reports
+coverage/
+coverage-final.json
+lcov.info
+test-output/
+test-results/
+
+# CI / Local tooling
+.idea_modules/
+.editorconfig.local
+*.orig
+*.rej
